@@ -52,10 +52,13 @@ for (const lang of ['en', 'uk']) {
     await page.keyboard.press('Tab');
     await expect(page.locator('.skip')).toBeFocused();
     await page.keyboard.press('Enter');
-    for (const id of ['about', 'projects', 'skills', 'services', 'availability', 'contact']) {
+    for (const id of ['about', 'projects', 'technology', 'evidence', 'skills', 'services', 'availability', 'contact']) {
       await expect(page.locator('#' + id)).toBeVisible();
     }
-    await expect(page.locator('#projects article')).toHaveCount(3);
+    await expect(page.locator('#projects article')).toHaveCount(4);
+    await expect(page.locator('#evidence')).toContainText('430/900');
+    await expect(page.locator('#contact')).toBeVisible();
+    await expect(page.locator('.contact-grid a').first()).toHaveAttribute('href', /portfolio\/issues\/new/);
     const example = page.locator('#projects details');
     await example.locator('summary').click();
     await expect(example).toHaveAttribute('open', '');
@@ -71,3 +74,4 @@ for (const lang of ['en', 'uk']) {
     await expect(page.locator('html')).toHaveAttribute('lang', lang === 'en' ? 'uk' : 'en');
   });
 }
+
