@@ -8,6 +8,7 @@ const mime = {
   '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.png': 'image/png',
+  '.webp': 'image/webp',
 };
 
 async function openPage(page, lang) {
@@ -56,6 +57,8 @@ for (const lang of ['en', 'uk']) {
       await expect(page.locator('#' + id)).toBeVisible();
     }
     await expect(page.locator('#projects article')).toHaveCount(4);
+    await expect(page.locator('.brand-banner img')).toBeVisible();
+    await expect.poll(() => page.locator('.brand-banner img').evaluate(img => img.complete && img.naturalWidth === 2172)).toBe(true);
     await expect(page.locator('#evidence')).toContainText('430/900');
     await expect(page.locator('#contact')).toBeVisible();
     await expect(page.locator('.contact-grid a').first()).toHaveAttribute('href', /portfolio\/issues\/new/);
