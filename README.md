@@ -1,16 +1,14 @@
-# Developer Portfolio
+# SYMBIOSIS — Local intelligence for real products
 
-A bilingual, static portfolio for document automation, local AI, software performance and remote collaboration. The interactive tools run entirely in the browser. Project links lead to public evidence. The DocuMind demonstration uses one synthetic receipt and includes its observed OCR failure.
+A bilingual static commercial website for SYMBIOSIS, DocuMind Smart Vision, CSV Smart Validator, and FreeCAD/QGIS integration prototypes. The site distinguishes verified stable local capabilities from research experiments. It does not distribute the private engine, weights, or private test logs.
 
 ## Local review
-
-Open `docs/index.html` from a browser that supports local file links, or serve `docs/` over localhost.
 
 ```sh
 python3 -m http.server 8000 --directory docs
 ```
 
-Visit <http://localhost:8000/> for English and <http://localhost:8000/uk.html> for Ukrainian.
+Visit <http://localhost:8000/> (English) or <http://localhost:8000/uk.html> (Ukrainian). The browser utilities run without an AI service; the synthetic receipt illustrates an observed OCR failure.
 
 ## Validation
 
@@ -21,12 +19,10 @@ npx playwright install chromium
 npx playwright test tests/browser.spec.cjs --workers=1
 ```
 
-Browser tests serve the static files through a Playwright fixture and check both languages, all three tools, keyboard navigation, the synthetic receipt, and layout widths from 320 to 1440 px.
+The tests cover both languages, product evidence, all three interactive utilities and responsive layouts at 320, 390, 768 and 1440 px.
 
 ## GitHub Pages
 
 [English](https://dmitro72-deputat.github.io/portfolio/) · [Українська](https://dmitro72-deputat.github.io/portfolio/uk.html)
 
-The GitHub Pages source is `main` and `/docs`. The English and Ukrainian pages have separate canonical URLs and reciprocal language alternatives.
-
-The project sitemap is at `/portfolio/sitemap.xml`. Search engines read `robots.txt` at the host root. Submit the portfolio sitemap directly in Google Search Console and Bing Webmaster Tools. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Google sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) · [Bing Webmaster Tools](https://www.bing.com/webmasters/about)
+The publishing source is `main` and `/docs`. Canonical URLs and reciprocal language alternatives are preserved. A pilot inquiry links to public repository issues; use fictional or anonymized data only and arrange any private channel separately.

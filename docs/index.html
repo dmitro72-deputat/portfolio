@@ -3,81 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Developer Portfolio | OCR, Automation &amp; Software Performance</title>
-<meta name="description" content="Portfolio for remote document automation, local OCR and AI integrations, software performance, and prototypes with reproducible evidence.">
-<meta name="theme-color" content="#07110f">
+<title>SYMBIOSIS | Local intelligence for real products</title>
+<meta name="description" content="Local AI products for documents, data and engineering. Explore SYMBIOSIS, verified offline capabilities and scoped technology pilots.">
+<meta name="theme-color" content="#0c1517">
 <link rel="canonical" href="https://dmitro72-deputat.github.io/portfolio/">
 <link rel="alternate" hreflang="en" href="https://dmitro72-deputat.github.io/portfolio/">
 <link rel="alternate" hreflang="uk" href="https://dmitro72-deputat.github.io/portfolio/uk.html">
 <link rel="alternate" hreflang="x-default" href="https://dmitro72-deputat.github.io/portfolio/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Developer Portfolio | OCR, Automation &amp; Software Performance">
-<meta property="og:description" content="Portfolio for remote document automation, local OCR and AI integrations, software performance, and prototypes with reproducible evidence.">
+<meta property="og:title" content="SYMBIOSIS | Local intelligence for real products">
+<meta property="og:description" content="Local AI products for documents, data and engineering. Explore SYMBIOSIS, verified offline capabilities and scoped technology pilots.">
 <meta property="og:url" content="https://dmitro72-deputat.github.io/portfolio/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://dmitro72-deputat.github.io/portfolio/assets/portfolio-preview.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Portfolio for document automation, local AI and software performance">
 <link rel="stylesheet" href="./style.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "url": "https://dmitro72-deputat.github.io/portfolio/",
-  "inLanguage": "en",
-  "mainEntity": {
-    "@type": "Person",
-    "alternateName": "dmitro72-deputat",
-    "url": "https://dmitro72-deputat.github.io/portfolio/",
-    "sameAs": "https://github.com/dmitro72-deputat",
-    "knowsAbout": ["Optical character recognition", "Document automation", "Local AI", "Software performance"]
-  }
-}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "SYMBIOSIS", "url": "https://dmitro72-deputat.github.io/portfolio/", "inLanguage": "en", "description": "Local AI products for documents, data and engineering. Explore SYMBIOSIS, verified offline capabilities and scoped technology pilots."}</script>
 <script defer src="./logic.js"></script>
 <script defer src="./app.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header>
-<a class="brand" href="./index.html"><span class="mark" aria-hidden="true">&lt;/&gt;</span>Developer Portfolio</a>
-<nav aria-label="Main navigation">
-<a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a>
-<a class="button" href="./uk.html" hreflang="uk" lang="uk">Українська</a>
-</nav>
-</header>
+<header class="site-header"><div class="inner nav-inner">
+<a class="brand" href="./index.html" aria-label="SYMBIOSIS"><span class="mark" aria-hidden="true"><i></i><i></i></span>SYMBIOSIS</a>
+<nav aria-label="Main navigation"><a href="#projects">Products</a><a href="#technology">Technology</a><a href="#evidence">Evidence</a><a href="#tools">Live tools</a><a href="#contact">Contact</a><a class="language" href="./uk.html" hreflang="uk" lang="uk">UA</a></nav>
+</div></header>
 <main id="main">
-<div class="hero"><div class="inner hero-grid">
-<div><h1>From messy documents to reliable data</h1><p class="lead">Document automation, local AI integrations and software performance work, with prototypes and results you can verify.</p><div class="actions"><a class="button primary" href="#projects">View projects</a><a class="button" href="#contact">Discuss a project</a></div></div>
-<aside class="hero-evidence" aria-label="Work at a glance">
-<ul><li><span>Documents</span>Ukrainian and English OCR</li><li><span>Performance</span>Runtime and memory benchmarks</li><li><span>Automation</span>Local tools and testable prototypes</li></ul>
-</aside>
-</div></div>
-<section id="about" class="inner narrow"><h2>About</h2><p>I build tools that turn scans, CSVs and other inputs into reliable data. For performance work, I start with a reproducible baseline and check that the output stays equivalent.</p></section>
-
-<section id="projects" class="inner">
-<h2>Projects</h2>
-<article class="project">
-<div><h3>DocuMind Smart Vision</h3><p>Document scanning and organization for iOS, alongside an Android prototype for extracting document fields locally. The rules matched 79 of 80 expected fields across 20 synthetic Ukrainian, English and mixed-language documents.</p><p class="meta">The Android prototype keeps extraction local and its tested APK has no Internet permission. Physical-device and Gemini Nano validation are pending.</p></div>
-<div class="card evidence"><h4>Ukrainian OCR example</h4><p>Linux Tesseract with <code>ukr+eng</code> read the date and total and misread the document number. The extraction rules left that field blank.</p>
-<details><summary>View the synthetic receipt and result</summary><img src="./assets/synthetic-receipt.png" width="1120" height="520" loading="lazy" alt="Synthetic receipt OCR-0010, dated 26 November 2026, totaling 135 Ukrainian hryvnias"><p><code>2026-11-26</code> · <code>135.00 UAH</code> · document number withheld</p></details></div>
-</article>
-<article class="project">
-<div><h3>Vesuvius Challenge — Villa</h3><p>Three optimizations developed in a fork for the patch cache writer, 3D ink planning and sparse OME-Zarr pyramid generation. These are operation-level benchmarks.</p><p class="meta">The planning output matched exactly. Six pyramid levels and the cache JSON matched byte for byte in their respective benchmarks. One bounded trained CPU check also matched across four configurations.</p></div>
-<div class="card evidence"><dl class="metrics"><div><dt>Cache Writer · 100,000 synthetic entries</dt><dd>1.101 → 0.246 s</dd><dd class="meta">62.606 → 1.356 MiB peak Python allocations. <a href="https://github.com/dmitro72-deputat/villa-validation/actions/runs/45852157905">Cache tests</a></dd></div>
-<div><dt>Native Ink Occupancy · Paris 4 surface</dt><dd>12.317 → 4.796 s</dd><dd class="meta">683.8 → 275.5 MiB peak RSS.</dd></div>
-<div><dt>Sparse Native Ink Pyramid · five prediction chunks</dt><dd>49.004 → 3.018 s</dd><dd class="meta">614.6 → 591.7 MiB peak RSS.</dd></div></dl>
-<p class="links"><a href="https://github.com/dmitro72-deputat/villa-validation/actions/runs/45925374244">Linux and benchmarks</a><a href="https://github.com/dmitro72-deputat/villa-validation/actions/runs/45925374241">Windows tests</a></p></div>
-</article>
-<article class="project">
-<div><h3>CSV Smart Validator</h3><p>A browser CSV validator with two repair interfaces. Flagsmith Experimentation assigned the variants and recorded exposures and successful exports. CSV content stays in the browser.</p><p class="meta">Toggle Wars participant · <a href="https://www.wemakedevs.org/certificates/XXSASZWE2Y">Verified certificate of participation</a></p></div>
-<div class="card evidence"><h4>Simulated browser traffic</h4><dl class="compact"><div><dt>Playwright sessions</dt><dd>160</dd></div><div><dt>Valid exports</dt><dd>115</dd></div><div><dt>Passing tests</dt><dd>27</dd></div></dl><p>Control 47/78. Inline 68/82. The simulation verified event collection.</p><p class="links"><a href="https://github.com/dmitro72-deputat/csv-smart-validator">GitHub</a><a href="https://raw.githubusercontent.com/dmitro72-deputat/csv-smart-validator/322075c3cfb2499868e1639f7582802ea14d7ffa/artifacts/toggle-wars-demo.mp4">Demo MP4</a><a href="https://raw.githubusercontent.com/dmitro72-deputat/csv-smart-validator/322075c3cfb2499868e1639f7582802ea14d7ffa/artifacts/flagsmith-dashboard.png">Flagsmith results</a></p></div>
-</article></section>
-<div class="band"><section id="skills" class="inner"><h2>Technical Skills</h2><ul class="skill-list"><li>Swift, SwiftUI, Apple Vision, PDFKit</li><li>Kotlin, Android, Tesseract, ML Kit</li><li>Python, NumPy, C++, OME-Zarr</li><li>JavaScript, TypeScript, Playwright, Flagsmith</li></ul></section></div>
-<section id="services" class="inner"><h2>Services</h2><ul class="services"><li><h3>Document processing and OCR</h3><p>Text recognition, source-linked fields and human review workflows.</p></li><li><h3>Automation and local AI</h3><p>CSV validation, data cleanup and scoped prototypes for local processing.</p></li><li><h3>Software performance</h3><p>Runtime and memory profiling, benchmark design and equivalence tests.</p></li></ul></section>
+<section id="about" class="hero"><div class="inner hero-grid">
+<div class="hero-copy"><p class="eyebrow">Your Sixth Sense · Local intelligence</p><h1>AI that works where your data lives.</h1><p class="lead">We build practical software on our own compact intelligence engine. Process sensitive inputs locally, verify results, and integrate intelligence into products without depending on external AI services.</p><div class="actions"><a href="#projects" class="button primary">Explore our products</a><a href="#contact" class="button secondary">Discuss a pilot</a></div></div>
+<div class="workflow" aria-label="A verified local processing workflow"><div class="workflow-heading"><span class="signal"></span>A verified local processing workflow</div>
+<div class="pipeline-item"><span class="pipeline-icon" aria-hidden="true">▤</span><div><strong>Input</strong><p>Documents, structured data, device context</p></div></div>
+<div class="connector" aria-hidden="true"></div>
+<div class="pipeline-item engine"><span class="pipeline-icon" aria-hidden="true"><span class="mark"><i></i><i></i></span></span><div><strong>SYMBIOSIS</strong><p>Local processing · reasoning · verification</p></div></div>
+<div class="connector" aria-hidden="true"></div>
+<div class="pipeline-item"><span class="pipeline-icon" aria-hidden="true">✓</span><div><strong>Output</strong><p>Result, supporting evidence or an explicit abstention</p></div></div>
+<p class="workflow-note">Architecture overview — not a live AI demo.</p></div>
+</div></section>
+<div class="stat-strip"><div class="inner stats"><div><strong>960/960</strong><span>SAIC regression checks passed</span></div><div><strong>4</strong><span>application integrations checked</span></div><div><strong>14</strong><span>native research mechanisms available</span></div></div></div>
+<section id="projects" class="inner"><div class="section-heading"><h2>Software for real work</h2><p>Products and integration prototypes designed to solve everyday data and engineering problems. Availability and validation are shown separately for each.</p></div>
+<div class="product-grid"><article class="product"><div class="product-top"><span class="product-symbol document-icon" aria-hidden="true">▤</span><span class="label">Mobile prototype</span></div><h3>DocuMind Smart Vision</h3><p>Scan and organize documents. An Android prototype extracts fields locally and leaves uncertain values for review.</p><p class="proof">79/80 expected fields matched by extraction rules across 20 synthetic documents. This is not a measure of universal OCR accuracy.</p><details><summary>View actual OCR example</summary><img src="./assets/synthetic-receipt.png" width="1120" height="520" loading="lazy" alt="Synthetic receipt, 135 Ukrainian hryvnias"><p><code>2026-11-26 · 135.00 UAH</code><br>Date and total recognized; document number withheld after an OCR misread.</p></details><a href="#contact" class="text-link">Discuss an integration</a></article><article class="product"><div class="product-top"><span class="product-symbol" aria-hidden="true">▦</span><span class="label">Browser prototype</span></div><h3>CSV Smart Validator</h3><p>Validate CSV files, catch format errors, and repair data before importing or exporting it. The file content is processed in the browser.</p><p class="proof">160 simulated browser sessions · 115 valid exports · 27 passing tests.</p><div class="links"><a href="https://raw.githubusercontent.com/dmitro72-deputat/csv-smart-validator/322075c3cfb2499868e1639f7582802ea14d7ffa/artifacts/toggle-wars-demo.mp4">Watch recorded demo</a><a href="https://github.com/dmitro72-deputat/csv-smart-validator">Public repository</a></div><a href="#tools" class="text-link">Try CSV/JSON tools</a></article><article class="product"><div class="product-top"><span class="product-symbol" aria-hidden="true">◇</span><span class="label">Integration prototype</span></div><h3>FreeCAD integration</h3><p>A local intelligence integration for FreeCAD workflows. Explore engineering data checks and workflow assistance in scoped pilots.</p><p class="proof">Included in SAIC application parity checks. Not a claim of autonomous CAD design.</p><a href="#contact" class="text-link">Discuss an integration</a></article><article class="product"><div class="product-top"><span class="product-symbol" aria-hidden="true">⊕</span><span class="label">Integration prototype</span></div><h3>QGIS integration</h3><p>A local intelligence integration for QGIS workflows. Explore validation and processing of spatial data in a defined GIS pilot.</p><p class="proof">Included in SAIC application parity checks. General autonomous geodata retrieval is not validated.</p><a href="#contact" class="text-link">Discuss an integration</a></article></div></section>
+<div class="band"><section id="technology" class="inner"><div class="section-heading"><h2>Own the intelligence layer.</h2><p>SYMBIOSIS is an independently developed on-device engine for scoped, verifiable tasks. It does not require a remote LLM or external AI API for its local processing.</p></div><div class="technology-grid">
+<article class="tech-card stable"><h3>Stable · SAIC 1.0</h3><p>Available for evaluation in verified local scenarios. The SDK, API and four application integrations have been tested against the stable baseline.</p><ul><li>Local processing and controlled input handling</li><li>Explicit results, uncertainty and source-linked evidence where applicable</li><li>Reproducible regression and integration checks</li></ul></article>
+<article class="tech-card research"><h3>Research · Neural Intelligence / Self-Repair</h3><p>Our experimental compact neural model works with native reasoning, planning, memory, learning and verification mechanisms. It can test possible code corrections in an isolated research copy.</p><ul><li>386,422 neural parameters in the investigated model</li><li>Physical Lenovo test: NI02 and controlled Self-Repair 01</li><li>General knowledge, broader reasoning and reliable online research remain under investigation</li></ul></article></div></section></div>
+<section id="evidence" class="inner"><div class="section-heading"><h2>Measured progress. Honest limits.</h2><p>Internal experiments and public engineering evidence. Benchmark results apply to the stated test sets, not to all real-world situations.</p></div><div class="evidence-grid">
+<article class="card chart-card"><h3>Self-Repair 02 · laboratory research</h3><div class="chart-row"><span>Original NI02</span><strong>380/900</strong></div><div class="bar" aria-hidden="true"><div style="width:42.222%"></div></div><div class="chart-row"><span>Research candidate</span><strong>430/900</strong></div><div class="bar improved" aria-hidden="true"><div style="width:47.778%"></div></div><p class="proof">900 blind tasks · 50 additional correct answers · one class of quantity-binding failures. No new errors were reported on this set.</p><p>A second blind set improved from 38/90 to 44/90. SAIC 960/960, MENTOR 62/62 and all 300 historical NI02 scenario grades remained unchanged.</p><p class="limit">Not a production release. Gains over random edit search and weight retraining were not confirmed. Self-Repair 02 physical acceptance is still pending.</p></article>
+<div class="evidence-stack"><article class="card"><h3>Self-Repair 01 · physical Lenovo test</h3><div class="big-metric">34 → 40 <span>/ 56</span></div><p>Recovered a controlled defect: 34/56 → 40/56 correct; identical to the intact control. 960/960 SAIC checks passed. Demonstrates constrained repair, not general self-rewriting.</p></article><article class="card" id="skills"><h3>Additional engineering work</h3><p>Performance optimization in the Vesuvius Challenge Villa fork. Operation-level measurements: cache writer 1.101 → 0.246 s; sparse pyramid generation 49.004 → 3.018 s. Output equivalence was checked in the respective benchmarks.</p><div class="links"><a href="https://github.com/dmitro72-deputat/villa-validation/actions/runs/45925374244">Public validation runs</a><a href="https://github.com/dmitro72-deputat/villa-validation/actions/runs/45925374241">Windows</a></div></article></div>
+</div></section>
+<div class="band"><section id="services" class="inner"><div class="section-heading"><h2>Bring intelligence into your workflow</h2><p>Work with us on a small, measurable pilot. We define the input, the target outcome, the baseline and the acceptance test together.</p></div><ul class="services"><li><h3>Document workflows</h3><p>OCR, field extraction and review flows for document-heavy operations.</p></li><li><h3>Local AI integration</h3><p>Embed and evaluate the SYMBIOSIS engine in a defined application or device workflow.</p></li><li><h3>Data & engineering automation</h3><p>Validation, CAD/GIS experiments and workflow performance testing.</p></li></ul><div class="actions"><a href="#contact" class="button primary">Discuss a pilot</a></div></section></div>
 <section id="tools" class="inner">
-<p class="eyebrow">Live demos</p><h2>Interactive tools</h2><p class="lead">Try the sample data or paste your own. Processing runs locally in this page.</p>
+<h2>Try local browser tools</h2><p class="lead">Text cleanup, CSV/JSON checks and document templates run in this browser. These are working utilities, not a live SYMBIOSIS neural-engine demonstration.</p>
 <div class="modes" role="group" aria-label="Interactive tools">
 <button type="button" data-mode="text" aria-pressed="true">Text cleanup</button>
 <button type="button" data-mode="data" aria-pressed="false">CSV and JSON</button>
@@ -98,10 +70,8 @@
 </div></div>
 <noscript><p>Enable JavaScript to run the interactive tools.</p></noscript>
 </section>
-<div class="band"><section id="availability" class="inner availability"><div>
-<h2>Available for Remote Work</h2>
-<p>Open to international collaboration on scoped prototypes, implementation work and technical audits.</p>
-</div><div id="contact"><h2>Contact</h2><p>Share the outcome you need and your constraints. For public GitHub conversations, use examples with fictional or anonymized data.</p><a class="button primary" href="https://github.com/dmitro72-deputat">GitHub profile</a></div></section></div>
+<div class="contact-band"><section id="availability" class="inner contact-grid"><div id="contact"><p class="eyebrow">Partnerships & pilots</p><h2>Let’s build a measurable pilot.</h2><p>Tell us about the workflow, required platform and success criteria. We are open to product partnerships, scoped integration pilots and conversations with technology partners and investors.</p></div><div><div class="actions"><a href="https://github.com/dmitro72-deputat/portfolio/issues/new?title=SYMBIOSIS%20pilot%20inquiry" class="button primary">Start a pilot inquiry</a><a href="https://github.com/dmitro72-deputat" class="button secondary">GitHub profile</a></div><p class="meta">Public GitHub inquiries should include only fictional or anonymized examples. We can agree on a private channel next.</p></div></section></div>
 </main>
-<footer><a href="https://github.com/dmitro72-deputat">GitHub</a> · The demos use synthetic samples.</footer>
-</body></html>
+<footer class="inner"><span>SYMBIOSIS · Your Sixth Sense</span><p>Local tools, testable outcomes. Research results are explicitly identified.</p><a href="https://github.com/dmitro72-deputat">GitHub</a></footer>
+</body>
+</html>
