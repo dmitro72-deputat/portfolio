@@ -124,3 +124,34 @@ footer span{font-weight:650;color:var(--ink)}
 .brand-banner img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid #244451;background:#051320}
 .brand-banner+.hero{padding-block:clamp(2.6rem,6vw,5rem)}
 @media(max-width:640px){.brand-banner img{border-radius:10px}}
+
+/* SYMBIOSIS corporate identity and responsive brand layout. */
+:root{--bg:#080f1a;--panel:#101e2d;--panel-dim:#0b1826;--border:#2a3e50;--ink:#f1f6fc;--muted:#b5c5d5;--accent:#76dce9;--accent-dark:#0c2935;--amber:#efc990}
+.site-header{background:#0a1320}
+.mark i+i{border-color:#4189b7}
+.hero{background:radial-gradient(ellipse at 78% 28%,#113b55 0%,transparent 55%);padding-block:clamp(2.8rem,5.8vw,5rem)}
+.hero-grid{gap:clamp(1.5rem,3.8vw,3.2rem);grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.hero-copy h1{font-size:clamp(2.2rem,4.1vw,4rem);line-height:1.07;max-width:none;text-wrap:balance;letter-spacing:-.04em;overflow-wrap:anywhere}
+.hero-copy h1 span{display:block;color:var(--accent);margin-top:.32em;font-size:.8em}
+.hero-copy .eyebrow{letter-spacing:.1em}
+.workflow{background:#102132;border-color:#2d5069}
+.pipeline-item{background:#152b3d;border-color:#2d4860}
+.engine{background:#174052;border-color:#458a9e}
+.connector{background:#458a9e}
+.signal{box-shadow:0 0 15px #76dce966}
+.stat-strip,.band{background:#0d1927}
+.product-symbol{background:#173548;border-color:#355b70}
+.primary,button[aria-pressed=true]{color:#071b29}
+.primary:hover{background:#b0edf2;color:#071b29}
+.secondary{border-color:#49677e}
+.button,button,select{border-radius:8px}
+.product,.tech-card,.card{border-radius:12px}
+.brand-banner{padding-block:0 clamp(1.4rem,3vw,2.5rem)}
+.brand-banner img{border-color:#29465c}
+.contact-band{background:linear-gradient(120deg,#163b4c,#0e2031);border-color:#32596c}
+.company{padding-block:clamp(2rem,4vw,3.5rem)}
+.company .section-heading{margin-bottom:0}
+textarea,pre.output{background:#0a1522}
+.bar{background:#253849}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-copy h1{max-width:27ch}.workflow{max-width:none}}
+@media(max-width:640px){.hero-copy h1{font-size:clamp(2rem,7.7vw,2.75rem)}.stats strong{font-size:clamp(1.22rem,4.3vw,1.55rem)}.brand-banner{padding-bottom:1.1rem}}

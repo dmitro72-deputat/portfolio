@@ -53,10 +53,13 @@ for (const lang of ['en', 'uk']) {
     await page.keyboard.press('Tab');
     await expect(page.locator('.skip')).toBeFocused();
     await page.keyboard.press('Enter');
-    for (const id of ['about', 'projects', 'technology', 'evidence', 'skills', 'services', 'availability', 'contact']) {
+    for (const id of ['about', 'projects', 'technology', 'evidence', 'skills', 'services', 'developers', 'company', 'availability', 'contact']) {
       await expect(page.locator('#' + id)).toBeVisible();
     }
     await expect(page.locator('#projects article')).toHaveCount(4);
+    await expect(page.locator('h1')).toContainText(lang === 'uk' ? 'Інтелект пристосовується до пристрою.' : 'Intelligence adapts to the device.');
+    await expect(page.locator('h1 span')).toContainText(lang === 'uk' ? 'А не навпаки.' : 'Not the other way around.');
+    await expect(page.locator('#evidence')).toContainText(lang === 'uk' ? 'код 1' : 'exit code 1');
     await expect(page.locator('.brand-banner img')).toBeVisible();
     await expect.poll(() => page.locator('.brand-banner img').evaluate(img => img.complete && img.naturalWidth === 2172)).toBe(true);
     await expect(page.locator('#evidence')).toContainText('430/900');

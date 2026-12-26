@@ -1,6 +1,8 @@
-# SYMBIOSIS — Local intelligence for real products
+# SYMBIOSIS — Your Sixth Sense
 
-A bilingual static commercial website for SYMBIOSIS, DocuMind Smart Vision, CSV Smart Validator, and FreeCAD/QGIS integration prototypes. The site distinguishes verified stable local capabilities from research experiments. It does not distribute the private engine, weights, or private test logs.
+Intelligence adapts to the device. Not the other way around.
+
+A bilingual static commercial website for SYMBIOSIS, DocuMind Smart Vision, CSV Smart Validator, and FreeCAD/QGIS integration prototypes. The site presents the company’s technology, products, solution areas, SDK evaluation, research evidence and partnership inquiries, distinguishing verified stable local capabilities from research experiments. It does not distribute the private engine, weights, or private test logs.
 
 ## Local review
 
