@@ -64,7 +64,8 @@ for (const lang of ['en', 'uk']) {
     await expect.poll(() => page.locator('.brand-banner img').evaluate(img => img.complete && img.naturalWidth === 2172)).toBe(true);
     await expect(page.locator('#evidence')).toContainText('430/900');
     await expect(page.locator('#contact')).toBeVisible();
-    await expect(page.locator('.contact-grid a').first()).toHaveAttribute('href', /portfolio\/issues\/new/);
+    await expect(page.locator('.contact-grid a').first()).toHaveAttribute('href', 'mailto:symbiosistechnology89@gmail.com');
+    await expect(page.locator('.contact-grid a.button.primary')).toHaveAttribute('href', /^mailto:symbiosistechnology89@gmail\.com\?/);
     const example = page.locator('#projects details');
     await example.locator('summary').click();
     await expect(example).toHaveAttribute('open', '');
